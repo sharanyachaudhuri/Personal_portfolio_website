@@ -6,7 +6,10 @@ import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    {/* import.meta.env.BASE_URL mirrors Vite's `base` config (see
+        vite.config.js) so routing works whether the app is served from the
+        domain root (local dev) or a subpath (GitHub Pages). */}
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <App />
     </BrowserRouter>
   </StrictMode>,
