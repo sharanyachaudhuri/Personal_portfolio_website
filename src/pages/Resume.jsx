@@ -4,7 +4,7 @@ const TEXT_PRIMARY = '#5b4a63'
 const TEXT_SECONDARY = '#8a7a94'
 const ACCENT_MINT = '#6f9c81'
 
-const RESUME_SRC = '/Sharanya_Chaudhuri_Resume.pdf'
+const RESUME_SRC = `${import.meta.env.BASE_URL}Sharanya_Chaudhuri_Resume.pdf`
 const RESUME_FILENAME = 'Sharanya_Chaudhuri_Resume.pdf'
 
 function DownloadIcon() {

@@ -14,7 +14,9 @@ const NAV_LINKS = [
 const NAVBAR_BG = '#f3ead8'
 const NAVBAR_TEXT = '#5b4a63'
 const NAVBAR_ACCENT = '#8a6d9c'
-const PROFILE_IMAGE_SRC = '/pfp.jpeg'
+// import.meta.env.BASE_URL mirrors Vite's `base` config so this resolves
+// correctly whether served from the domain root (dev) or a subpath (GitHub Pages).
+const PROFILE_IMAGE_SRC = `${import.meta.env.BASE_URL}pfp.jpeg`
 
 function Navbar() {
   const [isProfileExpanded, setIsProfileExpanded] = useState(false)

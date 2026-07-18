@@ -3,8 +3,10 @@ import { useState } from 'react'
 // Two fully self-contained illustrations (room + lighting + character all
 // baked in, same camera angle) — the whole interaction is just crossfading
 // between them.
-const NIGHT_SRC = '/night-sleeping.jpg'
-const DAY_SRC = '/day-working.png'
+// import.meta.env.BASE_URL mirrors Vite's `base` config so these resolve
+// correctly whether served from the domain root (dev) or a subpath (GitHub Pages).
+const NIGHT_SRC = `${import.meta.env.BASE_URL}night-sleeping.jpg`
+const DAY_SRC = `${import.meta.env.BASE_URL}day-working.png`
 
 const CROSSFADE_MS = 1800
 // Ease-out-quint — a slow-settling curve that reads as more deliberate than

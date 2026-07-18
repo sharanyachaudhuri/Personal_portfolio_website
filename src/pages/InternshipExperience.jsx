@@ -6,15 +6,19 @@ const ACCENT_MINT = '#6f9c81'
 const LOGO_BG = '#d8c7a1'
 const LOGO_ACCENT = '#8a6d9c'
 
+// import.meta.env.BASE_URL mirrors Vite's `base` config so logo paths resolve
+// correctly whether served from the domain root (dev) or a subpath (GitHub Pages).
+const withBase = (path) => `${import.meta.env.BASE_URL}${path}`
+
 // Fill in real company names, roles, dates, and section content once ready.
-// Swap `initials` for a real logo image (e.g. { logoSrc: '/logos/acme.png' })
+// Swap `initials` for a real logo image (e.g. { logoSrc: withBase('logos/acme.png') })
 // once those are available.
 const INTERNSHIPS = [
   {
     id: 1,
     company: 'Engaze',
     initials: 'EN',
-    logoSrc: '/engaze.jpg',
+    logoSrc: withBase('engaze.jpg'),
     role: 'Product Management Intern',
     duration: 'Jan 2026 – June 2026',
     responsibility:
@@ -42,7 +46,7 @@ const INTERNSHIPS = [
     id: 2,
     company: 'PwC',
     initials: 'PW',
-     logoSrc: '/pwc.png',
+    logoSrc: withBase('pwc.png'),
     role: 'AI/ML Intern',
     duration: 'June 2025 – July 2025',
     responsibility:
@@ -65,7 +69,7 @@ const INTERNSHIPS = [
     id: 3,
     company: 'EY',
     initials: 'EY',
-    logoSrc: '/EY.png',
+    logoSrc: withBase('EY.png'),
     role: 'Digital Transformation Intern',
     duration: 'June 2024 – Aug 2024',
     responsibility:

@@ -4,7 +4,7 @@ const TEXT_SECONDARY = '#8a7a94'
 const ACCENT_MINT = '#6f9c81'
 const TAG_BG = '#eee2c8'
 
-const ABOUT_PHOTO_SRC = '/Mypic.jpeg'
+const ABOUT_PHOTO_SRC = `${import.meta.env.BASE_URL}Mypic.jpeg`
 
 function AboutMe() {
   return (

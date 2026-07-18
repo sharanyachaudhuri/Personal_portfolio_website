@@ -7,15 +7,19 @@ const LOGO_BG = '#d8c7a1'
 const LOGO_ACCENT = '#8a6d9c'
 const TAG_BG = '#eee2c8'
 
+// import.meta.env.BASE_URL mirrors Vite's `base` config so logo paths resolve
+// correctly whether served from the domain root (dev) or a subpath (GitHub Pages).
+const withBase = (path) => `${import.meta.env.BASE_URL}${path}`
+
 // Fill in real institution names, dates, coursework, clubs, and takeaways
-// once ready. Swap `initials` for a real logo image (e.g. { logoSrc: '/logos/university.png' })
+// once ready. Swap `initials` for a real logo image (e.g. { logoSrc: withBase('logos/university.png') })
 // once those are available.
 const EDUCATION = [
   {
     id: 1,
     institution: 'K J Somaiya College of Engineering',
     initials: 'KJ',
-    logoSrc: '/Kj.png',
+    logoSrc: withBase('Kj.png'),
     degree: 'Bachelor of Technology, Information Technology',
     duration: '2022 – 2026',
     coursework: [
@@ -156,7 +160,7 @@ const EDUCATION = [
     id: 2,
     institution: 'New York University (Courant & Stern)',
     initials: 'NYU',
-    logoSrc: '/nyu.png',
+    logoSrc: withBase('nyu.png'),
     degree: 'Master of Science, Information Systems',
     duration: '2026 – 2028',
     coursework: [
